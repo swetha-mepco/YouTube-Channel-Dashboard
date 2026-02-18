@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+database.py
+create_tables.py
