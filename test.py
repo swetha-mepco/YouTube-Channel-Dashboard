@@ -1,9 +1,13 @@
-from data_processing.youtube_api import get_multiple_channels_data
+from database.database import insert_or_update_channel
 
-channel_list = [
-    "UC_x5XG1OV2P6uZZ5FSM9Ttw",  # Google Developers
-    "UC29ju8bIPH5as8OGnQzwJyA"   # Traversy Media
-]
+sample_channel = {
+    "channel_id": "UC123",
+    "channel_name": "Tech Channel",
+    "description": "Technology videos",
+    "subscribers": 10000,
+    "total_views": 500000,
+    "total_videos": 50,
+    "created_at": "2020-01-01"
+}
 
-df = get_multiple_channels_data(channel_list)
-print(df)
+insert_or_update_channel(sample_channel)
