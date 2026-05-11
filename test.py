@@ -7,7 +7,7 @@ sample_channel = {
     "subscribers": 10000,
     "total_views": 500000,
     "total_videos": 50,
-    "created_at": "2020-01-01"
+    "created_at": "2020-01-01",
 }
 
 insert_or_update_channel(sample_channel)

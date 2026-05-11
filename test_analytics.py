@@ -5,7 +5,7 @@ from analytics_queries import (
     engagement_rate,
     top_videos_by_engagement,
     posting_frequency,
-    monthly_upload_trends
+    monthly_upload_trends,
 )
 
 print("✅ Top 10 Most Viewed Videos")

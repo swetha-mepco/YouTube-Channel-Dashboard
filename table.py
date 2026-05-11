@@ -3,7 +3,8 @@ import sqlite3
 conn = sqlite3.connect("youtube_analytics.db")
 cursor = conn.cursor()
 
-cursor.execute("""
+cursor.execute(
+    """
 CREATE TABLE IF NOT EXISTS channels (
     channel_id TEXT PRIMARY KEY,
     channel_name TEXT,
@@ -13,9 +14,11 @@ CREATE TABLE IF NOT EXISTS channels (
     total_videos INTEGER,
     created_at TEXT
 )
-""")
+"""
+)
 
-cursor.execute("""
+cursor.execute(
+    """
 CREATE TABLE IF NOT EXISTS videos (
     video_id TEXT PRIMARY KEY,
     channel_id TEXT,
@@ -25,9 +28,11 @@ CREATE TABLE IF NOT EXISTS videos (
     duration TEXT,
     FOREIGN KEY(channel_id) REFERENCES channels(channel_id)
 )
-""")
+"""
+)
 
-cursor.execute("""
+cursor.execute(
+    """
 CREATE TABLE IF NOT EXISTS video_statistics (
     video_id TEXT PRIMARY KEY,
     views INTEGER,
@@ -35,7 +40,8 @@ CREATE TABLE IF NOT EXISTS video_statistics (
     comments INTEGER,
     FOREIGN KEY(video_id) REFERENCES videos(video_id)
 )
-""")
+"""
+)
 
 conn.commit()
 conn.close()

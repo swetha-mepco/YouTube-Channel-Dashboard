@@ -1,15 +1,18 @@
 import sqlite3
 
+
 def create_connection():
     conn = sqlite3.connect("youtube_analytics.db")
     conn.execute("PRAGMA foreign_keys = ON;")
     return conn
 
+
 def create_tables():
     conn = create_connection()
     cursor = conn.cursor()
 
-    cursor.execute("""
+    cursor.execute(
+        """
     CREATE TABLE IF NOT EXISTS channels (
         channel_id TEXT PRIMARY KEY,
         channel_name TEXT NOT NULL,
@@ -19,9 +22,11 @@ def create_tables():
         total_videos INTEGER,
         created_at TEXT
     );
-    """)
+    """
+    )
 
-    cursor.execute("""
+    cursor.execute(
+        """
     CREATE TABLE IF NOT EXISTS videos (
         video_id TEXT PRIMARY KEY,
         channel_id TEXT,
@@ -32,9 +37,11 @@ def create_tables():
         FOREIGN KEY (channel_id) REFERENCES channels(channel_id)
             ON DELETE CASCADE
     );
-    """)
+    """
+    )
 
-    cursor.execute("""
+    cursor.execute(
+        """
     CREATE TABLE IF NOT EXISTS video_statistics (
         video_id TEXT PRIMARY KEY,
         views INTEGER,
@@ -43,10 +50,12 @@ def create_tables():
         FOREIGN KEY (video_id) REFERENCES videos(video_id)
             ON DELETE CASCADE
     );
-    """)
+    """
+    )
 
     conn.commit()
     conn.close()
+
 
 if __name__ == "__main__":
     create_tables()

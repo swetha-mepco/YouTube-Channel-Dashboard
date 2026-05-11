@@ -2,6 +2,8 @@ import os
 import pandas as pd
 from googleapiclient.discovery import build
 from dotenv import load_dotenv
+from utils.error_handler import logger
+import streamlit as st  # for st.error if needed
 
 # --------------------------------------------------
 # Load API Key
@@ -17,7 +19,7 @@ def get_youtube_service():
     try:
         return build("youtube", "v3", developerKey=API_KEY)
     except Exception as e:
-        print("❌ Error connecting to YouTube API:", e)
+        logger.error(f"Error connecting to YouTube API: {e}")
         return None
 
 
@@ -30,10 +32,7 @@ def get_channel_info(channel_id):
         return None
 
     try:
-        request = youtube.channels().list(
-            part="snippet,statistics",
-            id=channel_id
-        )
+        request = youtube.channels().list(part="snippet,statistics", id=channel_id)
         response = request.execute()
 
         if not response.get("items"):
@@ -48,11 +47,11 @@ def get_channel_info(channel_id):
             "published_at": channel["snippet"]["publishedAt"],
             "subscriber_count": int(channel["statistics"].get("subscriberCount", 0)),
             "view_count": int(channel["statistics"].get("viewCount", 0)),
-            "video_count": int(channel["statistics"].get("videoCount", 0))
+            "video_count": int(channel["statistics"].get("videoCount", 0)),
         }
 
     except Exception as e:
-        print("❌ Error fetching channel info:", e)
+        logger.error(f"Error fetching channel info: {e}")
         return None
 
 
@@ -75,7 +74,7 @@ def get_all_video_ids(channel_id):
                 maxResults=50,
                 order="date",
                 pageToken=next_page_token,
-                type="video"
+                type="video",
             )
             response = request.execute()
 
@@ -87,7 +86,7 @@ def get_all_video_ids(channel_id):
                 break
 
         except Exception as e:
-            print("❌ Error fetching video IDs:", e)
+            logger.error(f"Error fetching video IDs: {e}")
             break
 
     return video_ids
@@ -104,12 +103,11 @@ def get_video_details(video_ids):
     videos_list = []
 
     for i in range(0, len(video_ids), 50):
-        batch_ids = video_ids[i:i + 50]
+        batch_ids = video_ids[i : i + 50]
 
         try:
             request = youtube.videos().list(
-                part="snippet,statistics,contentDetails",
-                id=",".join(batch_ids)
+                part="snippet,statistics,contentDetails", id=",".join(batch_ids)
             )
             response = request.execute()
 
@@ -117,21 +115,25 @@ def get_video_details(video_ids):
                 # Parse duration from ISO 8601 format
                 duration_str = item.get("contentDetails", {}).get("duration", "PT0S")
                 duration_seconds = parse_duration(duration_str)
-                
-                videos_list.append({
-                    "video_id": item.get("id", ""),
-                    "title": item["snippet"]["title"],
-                    "description": item["snippet"]["description"],
-                    "published_at": item["snippet"]["publishedAt"],
-                    "thumbnail": item["snippet"]["thumbnails"]["high"]["url"] if "thumbnails" in item["snippet"] else "",
-                    "view_count": int(item["statistics"].get("viewCount", 0)),
-                    "like_count": int(item["statistics"].get("likeCount", 0)),
-                    "comment_count": int(item["statistics"].get("commentCount", 0)),
-                    "duration": duration_seconds
-                })
+
+                videos_list.append(
+                    {
+                        "video_id": item.get("id", ""),
+                        "title": item["snippet"]["title"],
+                        "description": item["snippet"]["description"],
+                        "published_at": item["snippet"]["publishedAt"],
+                        "thumbnail": item["snippet"]["thumbnails"]["high"]["url"]
+                        if "thumbnails" in item["snippet"]
+                        else "",
+                        "view_count": int(item["statistics"].get("viewCount", 0)),
+                        "like_count": int(item["statistics"].get("likeCount", 0)),
+                        "comment_count": int(item["statistics"].get("commentCount", 0)),
+                        "duration": duration_seconds,
+                    }
+                )
 
         except Exception as e:
-            print("❌ Error fetching video details:", e)
+            logger.error(f"Error fetching video details: {e}")
             continue
 
     return videos_list
@@ -145,26 +147,26 @@ def parse_duration(duration_str):
     Convert ISO 8601 duration (e.g., 'PT1H30M45S') to seconds.
     """
     import re
-    
+
     if not duration_str:
         return 0
-    
+
     # Parse PT1H30M45S format
     hours = 0
     minutes = 0
     seconds = 0
-    
-    hour_match = re.search(r'(\d+)H', duration_str)
-    min_match = re.search(r'(\d+)M', duration_str)
-    sec_match = re.search(r'(\d+)S', duration_str)
-    
+
+    hour_match = re.search(r"(\d+)H", duration_str)
+    min_match = re.search(r"(\d+)M", duration_str)
+    sec_match = re.search(r"(\d+)S", duration_str)
+
     if hour_match:
         hours = int(hour_match.group(1))
     if min_match:
         minutes = int(min_match.group(1))
     if sec_match:
         seconds = int(sec_match.group(1))
-    
+
     return hours * 3600 + minutes * 60 + seconds
 
 
@@ -179,21 +181,21 @@ def extract_channel_videos(channel_id):
     3) Return as DataFrame
     """
     video_ids = get_all_video_ids(channel_id)
-    
+
     if not video_ids:
         return pd.DataFrame()
-    
+
     videos_list = get_video_details(video_ids)
-    
+
     if not videos_list:
         return pd.DataFrame()
-    
+
     # Convert to DataFrame
     df = pd.DataFrame(videos_list)
-    
+
     # Convert duration seconds to readable format
-    df['duration'] = df['duration'].apply(format_duration)
-    
+    df["duration"] = df["duration"].apply(format_duration)
+
     return df
 
 
@@ -206,11 +208,11 @@ def format_duration(seconds):
     """
     if seconds == 0:
         return "0:00"
-    
+
     hours = seconds // 3600
     minutes = (seconds % 3600) // 60
     secs = seconds % 60
-    
+
     if hours > 0:
         return f"{hours}:{minutes:02d}:{secs:02d}"
     else:

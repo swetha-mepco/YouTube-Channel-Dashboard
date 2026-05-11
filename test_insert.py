@@ -9,7 +9,7 @@ channel_data = {
     "total_views": 50000,
     "total_videos": 1,
     "created_at": datetime.now(),
-    "thumbnail_url": "http://test.com/image.jpg"
+    "thumbnail_url": "http://test.com/image.jpg",
 }
 
 videos_list = [
@@ -21,7 +21,7 @@ videos_list = [
         "duration": 600,
         "views": 1000,
         "likes": 200,
-        "comments": 50
+        "comments": 50,
     }
 ]
 
