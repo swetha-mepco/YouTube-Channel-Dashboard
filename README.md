@@ -24,7 +24,7 @@ pip install -r requirements-dev.txt
 
 3. **Run**:
 ```
-streamlit run app.py
+streamlit run m.py
 ```
 
 ## 📊 Features
