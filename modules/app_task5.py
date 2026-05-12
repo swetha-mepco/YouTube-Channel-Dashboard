@@ -1,6 +1,7 @@
 import sys
 import os
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 import streamlit as st
 from data_processing.video_extractor import extract_channel_videos
@@ -9,9 +10,11 @@ st.set_page_config(page_title="YouTube Video Dashboard", layout="wide")
 
 # -------------------- Header --------------------
 st.title("YouTube Channel Video Dashboard")
-st.markdown("""
+st.markdown(
+    """
 Enter a YouTube Channel ID to fetch **all video metadata** including views, likes, comments, duration, and thumbnails.
-""")
+"""
+)
 
 # -------------------- Input --------------------
 channel_id = st.text_input("Enter YouTube Channel ID", "")
@@ -41,5 +44,7 @@ if st.button("Fetch Video Data"):
                 with col2:
                     st.markdown(f"**Title:** {row['title']}")
                     st.markdown(f"**Published At:** {row['published_at']}")
-                    st.markdown(f"**Views:** {row['view_count']:,}  |  **Likes:** {row['like_count']:,}  |  **Comments:** {row['comment_count']:,}")
+                    st.markdown(
+                        f"**Views:** {row['view_count']:,}  |  **Likes:** {row['like_count']:,}  |  **Comments:** {row['comment_count']:,}"
+                    )
                     st.markdown(f"**Duration:** {row['duration']}")

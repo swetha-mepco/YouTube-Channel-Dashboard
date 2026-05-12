@@ -1,6 +1,7 @@
 import sys
 import os
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 import streamlit as st
 import re
@@ -16,7 +17,8 @@ st.set_page_config(page_title="YouTube Analytics Dashboard", layout="wide")
 # -----------------------------------
 st.title("📊 YouTube Channel Performance & Engagement Analytics")
 
-st.markdown("""
+st.markdown(
+    """
 ### 📌 Project Description
 This dashboard allows users to analyze basic performance metrics of any YouTube channel.
 
@@ -24,7 +26,8 @@ This dashboard allows users to analyze basic performance metrics of any YouTube 
 1. Enter a valid YouTube Channel ID  
 2. Click **Fetch Channel Data**  
 3. View channel statistics displayed below  
-""")
+"""
+)
 
 st.divider()
 
@@ -32,6 +35,7 @@ st.divider()
 # 3️⃣ Channel ID Input Field
 # -----------------------------------
 channel_id = st.text_input("Enter YouTube Channel ID")
+
 
 # -----------------------------------
 # 4️⃣ Input Validation Function
@@ -45,29 +49,29 @@ def is_valid_channel_id(cid):
     pattern = r"^UC[a-zA-Z0-9_-]{22}$"
     return re.match(pattern, cid)
 
+
 # -----------------------------------
 # 5️⃣ Submit Button
 # -----------------------------------
 if st.button("Fetch Channel Data"):
-
     # Check if input is empty
     if not channel_id:
         st.error("⚠ Please enter a Channel ID.")
 
     # Check if format is correct
     elif not is_valid_channel_id(channel_id):
-        st.error("⚠ Invalid Channel ID format. It must start with 'UC' and be 24 characters long.")
+        st.error(
+            "⚠ Invalid Channel ID format. It must start with 'UC' and be 24 characters long."
+        )
 
     else:
         # -----------------------------------
         # 6️⃣ Loading Spinner
         # -----------------------------------
         with st.spinner("Fetching data from YouTube API..."):
-
             df = extract_channel_data(channel_id)
 
             if df is not None:
-
                 st.success("✅ Data Retrieved Successfully!")
 
                 # -----------------------------------

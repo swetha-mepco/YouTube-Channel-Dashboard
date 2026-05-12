@@ -13,7 +13,7 @@ from analytics_queries import (
     engagement_rate,
     top_videos_by_engagement,
     posting_frequency,
-    monthly_upload_trends
+    monthly_upload_trends,
 )
 
 
@@ -49,7 +49,7 @@ st.header("1️⃣ Top 10 Most Viewed Videos")
 df_views = run_query(top_10_most_viewed, "Top 10 Most Viewed Videos")
 if df_views is not None:
     st.dataframe(df_views, use_container_width=True)
-    
+
     # Show chart
     if not df_views.empty:
         st.bar_chart(df_views.set_index("Title")["View_Count"])
@@ -73,7 +73,7 @@ st.header("3️⃣ Engagement Rate per Video")
 df_engagement = run_query(engagement_rate, "Engagement Rate")
 if df_engagement is not None:
     st.dataframe(df_engagement, use_container_width=True)
-    
+
     # Show top 5
     if not df_engagement.empty:
         st.subheader("📈 Top 5 by Engagement")
@@ -108,7 +108,7 @@ st.header("6️⃣ Monthly Upload Trends")
 df_monthly = run_query(monthly_upload_trends, "Monthly Trends")
 if df_monthly is not None:
     st.dataframe(df_monthly, use_container_width=True)
-    
+
     # Show chart
     if not df_monthly.empty:
         st.line_chart(df_monthly.set_index("Month")["Videos_Uploaded"])
@@ -124,5 +124,5 @@ st.markdown(
         <p>📊 YouTube Analytics Dashboard | Task 9 - SQL Analytics</p>
     </div>
     """,
-    unsafe_allow_html=True
+    unsafe_allow_html=True,
 )

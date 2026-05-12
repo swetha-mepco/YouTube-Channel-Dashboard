@@ -9,6 +9,3 @@ from data_processing.youtube_api import get_channel_details
 st.set_page_config(page_title="YouTube Analytics Dashboard")
 st.title("📊 YouTube Analytics Dashboard")
 st.write("Hello World! Streamlit is working 🚀")
-
-
-    

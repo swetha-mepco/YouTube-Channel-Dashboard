@@ -1,6 +1,7 @@
 import sys
 import os
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 import streamlit as st
 from data_processing.youtube_api import get_multiple_channels_data
@@ -9,9 +10,7 @@ from data_processing.youtube_api import get_multiple_channels_data
 # Page Configuration
 # --------------------------
 st.set_page_config(
-    page_title="YouTube Analytics Dashboard",
-    page_icon="📊",
-    layout="wide"
+    page_title="YouTube Analytics Dashboard", page_icon="📊", layout="wide"
 )
 
 # --------------------------
@@ -33,9 +32,11 @@ channel_ids_input = st.sidebar.text_area("Channel IDs")
 # Main Page Header
 # --------------------------
 st.title("📊 YouTube Channel Analytics Dashboard")
-st.markdown("""
+st.markdown(
+    """
 Fetch key metrics for multiple YouTube channels in one go and view the results in an organized dashboard.
-""")
+"""
+)
 
 # --------------------------
 # Fetch Data Button
@@ -63,9 +64,9 @@ if st.sidebar.button("Fetch Data"):
                 for index, row in df.iterrows():
                     st.markdown(f"### {row['channel_name']}")
                     col1, col2, col3 = st.columns(3)
-                    col1.metric("Subscribers", row['subscribers'])
-                    col2.metric("Total Views", row['total_views'])
-                    col3.metric("Total Videos", row['total_videos'])
+                    col1.metric("Subscribers", row["subscribers"])
+                    col2.metric("Total Views", row["total_views"])
+                    col3.metric("Total Videos", row["total_videos"])
                     st.markdown("---")
 
             else:

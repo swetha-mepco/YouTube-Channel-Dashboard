@@ -1,6 +1,7 @@
 import sys
 import os
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 import streamlit as st
 from data_processing.youtube_api import get_channel_data
@@ -9,9 +10,7 @@ from data_processing.youtube_api import get_channel_data
 # Page Configuration
 # --------------------------
 st.set_page_config(
-    page_title="YouTube Analytics Dashboard",
-    page_icon="📊",
-    layout="wide"
+    page_title="YouTube Analytics Dashboard", page_icon="📊", layout="wide"
 )
 
 # --------------------------
@@ -47,16 +46,16 @@ if st.sidebar.button("Fetch Channel Data"):
             df = get_channel_data(channel_id)
             if df is not None:
                 st.success("✅ Channel data fetched successfully!")
-                
+
                 # --------------------------
                 # Display Metrics in Columns
                 # --------------------------
                 col1, col2, col3 = st.columns(3)
-                
+
                 col1.metric("Subscribers", f"{df['subscribers'][0]}")
                 col2.metric("Total Views", f"{df['total_views'][0]}")
                 col3.metric("Total Videos", f"{df['total_videos'][0]}")
-                
+
                 # --------------------------
                 # Display Channel Info
                 # --------------------------

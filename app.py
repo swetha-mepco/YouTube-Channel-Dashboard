@@ -1,10 +1,18 @@
 """
-YouTube Channel Dashboard Analysis - Complete Unified Application
-=================================================================
-Homepage + 9 Menu Sections: Home, Dashboard, Analyse Channels, Videos, Comparison, 
-Channel Insights, Search/Filter, Reports/Exports, Help & FAQ
-All functionality integrated into single file using utils/dashboard_utils.py
+YouTube Channel Dashboard Analysis - Main App (Menus Only)
+===========================================================
+Left side: project title only (no buttons)
+Left menu: none
+Right side: project title only + menu options
+Menu mapping:
+- Analyse Channels -> Task 10
+- Dashboard -> Task 11
+- Videos -> Task 12
+- Comparison + Channel Insights -> Task 13
+- Reports & Exports -> Task 16
+- Help & FAQ -> Task 17
 """
+
 
 import streamlit as st
 import sys
@@ -13,16 +21,28 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), ".")))
 
 import pandas as pd
 import plotly.express as px
-from utils.dashboard_utils import (
-    get_all_channels, display_metric_cards, display_channel_metrics,
-    channel_sidebar, views_over_time_chart, top_videos_chart,
-    channel_comparison_table, monthly_trends_chart, get_channel_videos
-)
+# Keep only shared imports here; task pages will be rendered directly
 from data_processing.video_extractor import get_channel_info, get_all_video_ids, get_video_details
 from data_processing.data_insertion import store_channel_data
 from database.db import get_session
 from sqlalchemy import text
 from utils.error_handler import validate_channel_id
+
+# Import pages only; we will render them via streamlit.
+from pages import (
+    app_task10,
+    app_task11,
+    app_task12,
+    app_task13,
+    app_task16,
+    app_task17,
+)
+
+# If the page modules don’t expose a render() function, we fall back to running
+# their module-level Streamlit code via import. This keeps the expected outputs
+# identical to the original task pages.
+
+
 
 # ============================================================
 # Page Configuration + Enhanced CSS
@@ -59,12 +79,16 @@ st.markdown("""
 # ============================================================
 # Global Data Cache
 # ============================================================
+from utils.dashboard_utils import get_all_channels, display_metric_cards, display_channel_metrics, channel_sidebar, \
+    top_videos_chart, views_over_time_chart, channel_comparison_table, monthly_trends_chart, get_channel_videos
+
 @st.cache_data
 def load_global_data():
     channels_df = get_all_channels()
     return channels_df
 
 channels_df = load_global_data()
+
 
 # ============================================================
 # Enhanced Sidebar Navigation (User Requested Menus)
@@ -80,12 +104,12 @@ with st.sidebar:
         "🎬 Videos",
         "⚖️ Comparison",
         "📈 Channel Insights",
-        "🔎 Search & Filter",
         "📤 Reports & Exports",
         "❓ Help & FAQ"
     ]
     
     selected_page = st.radio("Navigate:", menu_options, index=0)
+
 
 # ============================================================
 # HOME - Dashboard Overview
@@ -131,7 +155,12 @@ if selected_page == "🏠 Home":
 # DASHBOARD - Channel Overview (Task 11)
 # ============================================================
 elif selected_page == "📊 Dashboard":
-    st.markdown('<h1 class="section-header">📊 Dashboard Overview</h1>', unsafe_allow_html=True)
+    # Render the original Task 11 page exactly
+    import importlib
+    importlib.reload(app_task11)
+    # NOTE: app_task11 already renders its own headers/content.
+    st.stop()
+
     
     if channels_df.empty:
         st.warning("⚠️ No data. Add channels first!")
@@ -152,7 +181,10 @@ elif selected_page == "📊 Dashboard":
 # ANALYSE CHANNELS - Data Collection (Task 8)
 # ============================================================
 elif selected_page == "🔍 Analyse Channels":
-    st.markdown('<h1 class="section-header">🔍 Analyse New Channels</h1>', unsafe_allow_html=True)
+    import importlib
+    importlib.reload(app_task10)
+    st.stop()
+
     
     st.info("👈 Enter Channel ID → Fetch → Store Data")
     
@@ -181,7 +213,10 @@ elif selected_page == "🔍 Analyse Channels":
 # VIDEOS - Video Analysis (Task 14 style)
 # ============================================================
 elif selected_page == "🎬 Videos":
-    st.markdown('<h1 class="section-header">🎬 Video Analytics</h1>', unsafe_allow_html=True)
+    import importlib
+    importlib.reload(app_task12)
+    st.stop()
+
     
     channel_uid, _ = channel_sidebar(channels_df, "Video Analysis")
     
@@ -200,7 +235,10 @@ elif selected_page == "🎬 Videos":
 # COMPARISON - Channel Comparison (Task 15)
 # ============================================================
 elif selected_page == "⚖️ Comparison":
-    st.markdown('<h1 class="section-header">⚖️ Channel Comparison</h1>', unsafe_allow_html=True)
+    import importlib
+    importlib.reload(app_task13)
+    st.stop()
+
     
     _, selected_channels = channel_sidebar(channels_df, "Comparison")
     
@@ -216,7 +254,10 @@ elif selected_page == "⚖️ Comparison":
 # CHANNEL INSIGHTS - Advanced Analytics (Task 13/12)
 # ============================================================
 elif selected_page == "📈 Channel Insights":
-    st.markdown('<h1 class="section-header">📈 Channel Insights</h1>', unsafe_allow_html=True)
+    import importlib
+    importlib.reload(app_task13)
+    st.stop()
+
     
     channel_uid, _ = channel_sidebar(channels_df, "Insights")
     
@@ -258,7 +299,10 @@ elif selected_page == "🔎 Search & Filter":
 # REPORTS & EXPORTS (Task 16 simplified)
 # ============================================================
 elif selected_page == "📤 Reports & Exports":
-    st.markdown('<h1 class="section-header">📤 Reports & Exports</h1>', unsafe_allow_html=True)
+    import importlib
+    importlib.reload(app_task16)
+    st.stop()
+
     
     st.info("📊 Download platform data")
     
@@ -283,7 +327,10 @@ elif selected_page == "📤 Reports & Exports":
 # HELP & FAQ (Task 18)
 # ============================================================
 elif selected_page == "❓ Help & FAQ":
-    st.markdown('<h1 class="section-header">❓ Help & FAQ</h1>', unsafe_allow_html=True)
+    import importlib
+    importlib.reload(app_task17)
+    st.stop()
+
     
     st.markdown("""
     ## 🎯 Quick Start

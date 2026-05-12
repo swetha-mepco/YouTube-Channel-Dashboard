@@ -1,0 +1,745 @@
+2026-05-11 11:31:20,478 - INFO - Query success: 142 rows
+2026-05-11 11:31:32,629 - INFO - Query success: 1 rows
+2026-05-11 11:31:32,649 - INFO - Query success: 1 rows
+2026-05-11 11:31:32,688 - INFO - Query success: 1 rows
+2026-05-11 11:31:53,869 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 11:31:53,913 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 11:31:53,924 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp63epr2vm.
+2026-05-11 11:31:53,927 - INFO - Opening browser.
+2026-05-11 11:31:53,929 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpgu1ovbst.
+2026-05-11 11:31:53,929 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpgu1ovbst
+2026-05-11 11:31:54,748 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmp63epr2vm/index.html
+2026-05-11 11:31:54,760 - INFO - Waiting on all navigates
+2026-05-11 11:31:57,541 - INFO - All navigates done, putting them all in queue.
+2026-05-11 11:31:57,545 - INFO - Getting tab from queue (has 1)
+2026-05-11 11:31:57,545 - INFO - Got 1898
+2026-05-11 11:31:57,546 - INFO - Processing _Upload_Frequency_Heatmap.png
+2026-05-11 11:31:57,546 - INFO - Sending big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 11:31:57,859 - INFO - Sent big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 11:31:57,860 - INFO - Reloading tab 1898 before return.
+2026-05-11 11:31:58,070 - INFO - Putting tab 1898 back (queue size: 0).
+2026-05-11 11:31:58,070 - INFO - Waiting for all cleanups to finish.
+2026-05-11 11:31:58,071 - INFO - Exiting Kaleido
+2026-05-11 11:31:58,071 - INFO - Closing browser.
+2026-05-11 11:31:58,123 - INFO - Closing browser.
+2026-05-11 11:31:58,126 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:31:58,127 - INFO - shutil.rmtree worked.
+2026-05-11 11:31:58,127 - INFO - Cancelling tasks.
+2026-05-11 11:31:58,128 - INFO - Exiting Kaleido/Choreo
+2026-05-11 11:31:58,440 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:31:58,441 - INFO - shutil.rmtree worked.
+2026-05-11 11:31:58,442 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:31:58,443 - INFO - shutil.rmtree worked.
+2026-05-11 11:31:58,444 - INFO - Cancelling tasks.
+2026-05-11 11:31:58,444 - INFO - Exiting Kaleido/Choreo
+2026-05-11 11:31:58,502 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:31:58,504 - INFO - shutil.rmtree worked.
+2026-05-11 11:31:58,650 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 11:31:58,661 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 11:31:58,667 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp0aiodokt.
+2026-05-11 11:31:58,672 - INFO - Opening browser.
+2026-05-11 11:31:58,674 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpul9lmgrq.
+2026-05-11 11:31:58,674 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpul9lmgrq
+2026-05-11 11:31:59,384 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmp0aiodokt/index.html
+2026-05-11 11:31:59,427 - INFO - Waiting on all navigates
+2026-05-11 11:32:02,474 - INFO - All navigates done, putting them all in queue.
+2026-05-11 11:32:02,477 - INFO - Getting tab from queue (has 1)
+2026-05-11 11:32:02,477 - INFO - Got CA06
+2026-05-11 11:32:02,478 - INFO - Processing _View_Count_Distribution.png
+2026-05-11 11:32:02,479 - INFO - Sending big command for _View_Count_Distribution.png.
+2026-05-11 11:32:02,710 - INFO - Sent big command for _View_Count_Distribution.png.
+2026-05-11 11:32:02,713 - INFO - Reloading tab CA06 before return.
+2026-05-11 11:32:02,926 - INFO - Putting tab CA06 back (queue size: 0).
+2026-05-11 11:32:02,929 - INFO - Waiting for all cleanups to finish.
+2026-05-11 11:32:02,930 - INFO - Exiting Kaleido
+2026-05-11 11:32:02,934 - INFO - Closing browser.
+2026-05-11 11:32:03,002 - INFO - Closing browser.
+2026-05-11 11:32:03,007 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:32:03,010 - INFO - shutil.rmtree worked.
+2026-05-11 11:32:03,014 - INFO - Cancelling tasks.
+2026-05-11 11:32:03,015 - INFO - Exiting Kaleido/Choreo
+2026-05-11 11:32:03,428 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:32:03,429 - INFO - shutil.rmtree worked.
+2026-05-11 11:32:03,430 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:32:03,431 - INFO - shutil.rmtree worked.
+2026-05-11 11:32:03,432 - INFO - Cancelling tasks.
+2026-05-11 11:32:03,432 - INFO - Exiting Kaleido/Choreo
+2026-05-11 11:32:03,473 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:32:03,475 - INFO - shutil.rmtree worked.
+2026-05-11 11:32:03,535 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 11:32:03,537 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 11:32:03,539 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp7d5vme0n.
+2026-05-11 11:32:03,541 - INFO - Opening browser.
+2026-05-11 11:32:03,543 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpy19y9diy.
+2026-05-11 11:32:03,544 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpy19y9diy
+2026-05-11 11:32:04,269 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmp7d5vme0n/index.html
+2026-05-11 11:32:04,317 - INFO - Waiting on all navigates
+2026-05-11 11:32:07,238 - INFO - All navigates done, putting them all in queue.
+2026-05-11 11:32:07,242 - INFO - Getting tab from queue (has 1)
+2026-05-11 11:32:07,242 - INFO - Got 0C44
+2026-05-11 11:32:07,243 - INFO - Processing _Engagement_Metrics_Over_Time.png
+2026-05-11 11:32:07,244 - INFO - Sending big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 11:32:07,549 - INFO - Sent big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 11:32:07,550 - INFO - Reloading tab 0C44 before return.
+2026-05-11 11:32:07,755 - INFO - Putting tab 0C44 back (queue size: 0).
+2026-05-11 11:32:07,755 - INFO - Waiting for all cleanups to finish.
+2026-05-11 11:32:07,756 - INFO - Exiting Kaleido
+2026-05-11 11:32:07,756 - INFO - Closing browser.
+2026-05-11 11:32:07,804 - INFO - Closing browser.
+2026-05-11 11:32:07,830 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:32:07,833 - INFO - shutil.rmtree worked.
+2026-05-11 11:32:07,835 - INFO - Cancelling tasks.
+2026-05-11 11:32:07,840 - INFO - Exiting Kaleido/Choreo
+2026-05-11 11:32:08,185 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:32:08,187 - INFO - shutil.rmtree worked.
+2026-05-11 11:32:08,188 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:32:08,190 - INFO - shutil.rmtree worked.
+2026-05-11 11:32:08,191 - INFO - Cancelling tasks.
+2026-05-11 11:32:08,192 - INFO - Exiting Kaleido/Choreo
+2026-05-11 11:32:08,377 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 11:32:08,380 - INFO - shutil.rmtree worked.
+2026-05-11 11:32:52,022 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-11 11:33:10,831 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-11 12:24:37,531 - INFO - Query success: 142 rows
+2026-05-11 12:24:46,993 - INFO - Query success: 1 rows
+2026-05-11 12:24:47,031 - INFO - Query success: 1 rows
+2026-05-11 12:24:47,056 - INFO - Query success: 1 rows
+2026-05-11 12:25:11,330 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 12:25:11,375 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 12:25:11,380 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpk1a0cz0w.
+2026-05-11 12:25:11,382 - INFO - Opening browser.
+2026-05-11 12:25:11,385 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpl0g2b6iu.
+2026-05-11 12:25:11,385 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpl0g2b6iu
+2026-05-11 12:25:12,332 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpk1a0cz0w/index.html
+2026-05-11 12:25:12,435 - INFO - Waiting on all navigates
+2026-05-11 12:25:15,032 - INFO - All navigates done, putting them all in queue.
+2026-05-11 12:25:15,037 - INFO - Getting tab from queue (has 1)
+2026-05-11 12:25:15,039 - INFO - Got 750C
+2026-05-11 12:25:15,040 - INFO - Processing _Upload_Frequency_Heatmap.png
+2026-05-11 12:25:15,041 - INFO - Sending big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 12:25:15,341 - INFO - Sent big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 12:25:15,343 - INFO - Reloading tab 750C before return.
+2026-05-11 12:25:15,592 - INFO - Putting tab 750C back (queue size: 0).
+2026-05-11 12:25:15,592 - INFO - Waiting for all cleanups to finish.
+2026-05-11 12:25:15,593 - INFO - Exiting Kaleido
+2026-05-11 12:25:15,593 - INFO - Closing browser.
+2026-05-11 12:25:15,669 - INFO - Closing browser.
+2026-05-11 12:25:15,672 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:25:15,674 - INFO - shutil.rmtree worked.
+2026-05-11 12:25:15,680 - INFO - Cancelling tasks.
+2026-05-11 12:25:15,681 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:25:16,054 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:25:16,055 - INFO - shutil.rmtree worked.
+2026-05-11 12:25:16,056 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:25:16,057 - INFO - shutil.rmtree worked.
+2026-05-11 12:25:16,058 - INFO - Cancelling tasks.
+2026-05-11 12:25:16,058 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:25:16,099 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:25:16,101 - INFO - shutil.rmtree worked.
+2026-05-11 12:25:16,264 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 12:25:16,266 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 12:25:16,271 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpy07pjwm9.
+2026-05-11 12:25:16,275 - INFO - Opening browser.
+2026-05-11 12:25:16,286 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp9gtv_r7d.
+2026-05-11 12:25:16,286 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmp9gtv_r7d
+2026-05-11 12:25:17,150 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpy07pjwm9/index.html
+2026-05-11 12:25:17,164 - INFO - Waiting on all navigates
+2026-05-11 12:25:19,982 - INFO - All navigates done, putting them all in queue.
+2026-05-11 12:25:19,988 - INFO - Getting tab from queue (has 1)
+2026-05-11 12:25:19,990 - INFO - Got 15FC
+2026-05-11 12:25:19,992 - INFO - Processing _View_Count_Distribution.png
+2026-05-11 12:25:19,995 - INFO - Sending big command for _View_Count_Distribution.png.
+2026-05-11 12:25:20,406 - INFO - Sent big command for _View_Count_Distribution.png.
+2026-05-11 12:25:20,412 - INFO - Reloading tab 15FC before return.
+2026-05-11 12:25:20,820 - INFO - Putting tab 15FC back (queue size: 0).
+2026-05-11 12:25:20,845 - INFO - Waiting for all cleanups to finish.
+2026-05-11 12:25:20,855 - INFO - Exiting Kaleido
+2026-05-11 12:25:20,857 - INFO - Closing browser.
+2026-05-11 12:25:21,571 - INFO - Closing browser.
+2026-05-11 12:25:21,575 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:25:21,675 - INFO - shutil.rmtree worked.
+2026-05-11 12:25:21,689 - INFO - Cancelling tasks.
+2026-05-11 12:25:21,698 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:25:24,574 - WARNING - Resorting to unclean kill browser.
+2026-05-11 12:25:25,302 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:25:25,303 - INFO - shutil.rmtree worked.
+2026-05-11 12:25:25,304 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:25:25,306 - INFO - shutil.rmtree worked.
+2026-05-11 12:25:25,306 - INFO - Cancelling tasks.
+2026-05-11 12:25:25,307 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:25:25,441 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:25:25,442 - INFO - shutil.rmtree worked.
+2026-05-11 12:52:44,607 - INFO - Query success: 142 rows
+2026-05-11 12:54:38,161 - INFO - Query success: 142 rows
+2026-05-11 12:55:30,138 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 12:55:30,141 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 12:55:30,145 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpdagbi7k2.
+2026-05-11 12:55:30,151 - INFO - Opening browser.
+2026-05-11 12:55:30,155 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpr7w6_hi8.
+2026-05-11 12:55:30,155 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpr7w6_hi8
+2026-05-11 12:55:31,030 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpdagbi7k2/index.html
+2026-05-11 12:55:31,063 - INFO - Waiting on all navigates
+2026-05-11 12:55:33,741 - INFO - All navigates done, putting them all in queue.
+2026-05-11 12:55:33,745 - INFO - Getting tab from queue (has 1)
+2026-05-11 12:55:33,746 - INFO - Got 2437
+2026-05-11 12:55:33,746 - INFO - Processing _Upload_Frequency_Heatmap.png
+2026-05-11 12:55:33,747 - INFO - Sending big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 12:55:34,099 - INFO - Sent big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 12:55:34,100 - INFO - Reloading tab 2437 before return.
+2026-05-11 12:55:34,326 - INFO - Putting tab 2437 back (queue size: 0).
+2026-05-11 12:55:34,327 - INFO - Waiting for all cleanups to finish.
+2026-05-11 12:55:34,328 - INFO - Exiting Kaleido
+2026-05-11 12:55:34,329 - INFO - Closing browser.
+2026-05-11 12:55:34,395 - INFO - Closing browser.
+2026-05-11 12:55:34,398 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:34,400 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:34,402 - INFO - Cancelling tasks.
+2026-05-11 12:55:34,404 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:55:34,929 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:34,931 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:34,931 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:34,933 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:34,933 - INFO - Cancelling tasks.
+2026-05-11 12:55:34,934 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:55:34,968 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:34,971 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:35,095 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 12:55:35,099 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 12:55:35,100 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpx1846h66.
+2026-05-11 12:55:35,105 - INFO - Opening browser.
+2026-05-11 12:55:35,109 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp7hkmphfz.
+2026-05-11 12:55:35,109 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmp7hkmphfz
+2026-05-11 12:55:35,831 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpx1846h66/index.html
+2026-05-11 12:55:35,840 - INFO - Waiting on all navigates
+2026-05-11 12:55:38,686 - INFO - All navigates done, putting them all in queue.
+2026-05-11 12:55:38,688 - INFO - Getting tab from queue (has 1)
+2026-05-11 12:55:38,689 - INFO - Got 290B
+2026-05-11 12:55:38,689 - INFO - Processing _View_Count_Distribution.png
+2026-05-11 12:55:38,690 - INFO - Sending big command for _View_Count_Distribution.png.
+2026-05-11 12:55:38,922 - INFO - Sent big command for _View_Count_Distribution.png.
+2026-05-11 12:55:38,922 - INFO - Reloading tab 290B before return.
+2026-05-11 12:55:39,176 - INFO - Putting tab 290B back (queue size: 0).
+2026-05-11 12:55:39,176 - INFO - Waiting for all cleanups to finish.
+2026-05-11 12:55:39,177 - INFO - Exiting Kaleido
+2026-05-11 12:55:39,178 - INFO - Closing browser.
+2026-05-11 12:55:39,312 - INFO - Closing browser.
+2026-05-11 12:55:39,317 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:39,319 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:39,322 - INFO - Cancelling tasks.
+2026-05-11 12:55:39,326 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:55:39,843 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:39,844 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:39,845 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:39,846 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:39,847 - INFO - Cancelling tasks.
+2026-05-11 12:55:39,847 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:55:39,891 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:39,893 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:39,976 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 12:55:39,978 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 12:55:39,980 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmprfjc_5ej.
+2026-05-11 12:55:39,989 - INFO - Opening browser.
+2026-05-11 12:55:39,991 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpismegb00.
+2026-05-11 12:55:39,991 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpismegb00
+2026-05-11 12:55:40,719 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmprfjc_5ej/index.html
+2026-05-11 12:55:40,759 - INFO - Waiting on all navigates
+2026-05-11 12:55:43,368 - INFO - All navigates done, putting them all in queue.
+2026-05-11 12:55:43,371 - INFO - Getting tab from queue (has 1)
+2026-05-11 12:55:43,371 - INFO - Got FFA6
+2026-05-11 12:55:43,372 - INFO - Processing _Engagement_Metrics_Over_Time.png
+2026-05-11 12:55:43,372 - INFO - Sending big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 12:55:43,622 - INFO - Sent big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 12:55:43,623 - INFO - Reloading tab FFA6 before return.
+2026-05-11 12:55:43,825 - INFO - Putting tab FFA6 back (queue size: 0).
+2026-05-11 12:55:43,826 - INFO - Waiting for all cleanups to finish.
+2026-05-11 12:55:43,826 - INFO - Exiting Kaleido
+2026-05-11 12:55:43,827 - INFO - Closing browser.
+2026-05-11 12:55:43,876 - INFO - Closing browser.
+2026-05-11 12:55:43,881 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:43,882 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:43,883 - INFO - Cancelling tasks.
+2026-05-11 12:55:43,887 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:55:44,168 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:44,169 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:44,170 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:44,171 - INFO - shutil.rmtree worked.
+2026-05-11 12:55:44,171 - INFO - Cancelling tasks.
+2026-05-11 12:55:44,172 - INFO - Exiting Kaleido/Choreo
+2026-05-11 12:55:44,224 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 12:55:44,225 - INFO - shutil.rmtree worked.
+2026-05-11 13:05:49,100 - INFO - Query success: 142 rows
+2026-05-11 13:06:46,907 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:06:46,965 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:06:46,970 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmptd7b886z.
+2026-05-11 13:06:46,973 - INFO - Opening browser.
+2026-05-11 13:06:46,976 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpvb4z54a7.
+2026-05-11 13:06:46,977 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpvb4z54a7
+2026-05-11 13:06:47,804 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmptd7b886z/index.html
+2026-05-11 13:06:47,821 - INFO - Waiting on all navigates
+2026-05-11 13:06:51,097 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:06:51,102 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:06:51,103 - INFO - Got 1AE7
+2026-05-11 13:06:51,104 - INFO - Processing _Upload_Frequency_Heatmap.png
+2026-05-11 13:06:51,104 - INFO - Sending big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 13:06:51,378 - INFO - Sent big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 13:06:51,380 - INFO - Reloading tab 1AE7 before return.
+2026-05-11 13:06:51,575 - INFO - Putting tab 1AE7 back (queue size: 0).
+2026-05-11 13:06:51,576 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:06:51,577 - INFO - Exiting Kaleido
+2026-05-11 13:06:51,578 - INFO - Closing browser.
+2026-05-11 13:06:51,635 - INFO - Closing browser.
+2026-05-11 13:06:51,669 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:06:51,671 - INFO - shutil.rmtree worked.
+2026-05-11 13:06:51,674 - INFO - Cancelling tasks.
+2026-05-11 13:06:51,675 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:06:52,013 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:06:52,014 - INFO - shutil.rmtree worked.
+2026-05-11 13:06:52,015 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:06:52,016 - INFO - shutil.rmtree worked.
+2026-05-11 13:06:52,016 - INFO - Cancelling tasks.
+2026-05-11 13:06:52,017 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:06:52,044 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:06:52,045 - INFO - shutil.rmtree worked.
+2026-05-11 13:06:52,339 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:06:52,342 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:06:52,343 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpgp6nbu7_.
+2026-05-11 13:06:52,345 - INFO - Opening browser.
+2026-05-11 13:06:52,349 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpapeqt4bf.
+2026-05-11 13:06:52,349 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpapeqt4bf
+2026-05-11 13:06:53,043 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpgp6nbu7_/index.html
+2026-05-11 13:06:53,045 - INFO - Waiting on all navigates
+2026-05-11 13:06:55,724 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:06:55,726 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:06:55,726 - INFO - Got 077B
+2026-05-11 13:06:55,727 - INFO - Processing _View_Count_Distribution.png
+2026-05-11 13:06:55,727 - INFO - Sending big command for _View_Count_Distribution.png.
+2026-05-11 13:06:55,930 - INFO - Sent big command for _View_Count_Distribution.png.
+2026-05-11 13:06:55,931 - INFO - Reloading tab 077B before return.
+2026-05-11 13:06:56,100 - INFO - Putting tab 077B back (queue size: 0).
+2026-05-11 13:06:56,101 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:06:56,101 - INFO - Exiting Kaleido
+2026-05-11 13:06:56,104 - INFO - Closing browser.
+2026-05-11 13:06:56,152 - INFO - Closing browser.
+2026-05-11 13:06:56,156 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:06:56,159 - INFO - shutil.rmtree worked.
+2026-05-11 13:06:56,161 - INFO - Cancelling tasks.
+2026-05-11 13:06:56,162 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:06:56,410 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:06:56,411 - INFO - shutil.rmtree worked.
+2026-05-11 13:06:56,411 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:06:56,412 - INFO - shutil.rmtree worked.
+2026-05-11 13:06:56,413 - INFO - Cancelling tasks.
+2026-05-11 13:06:56,413 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:06:56,468 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:06:56,471 - INFO - shutil.rmtree worked.
+2026-05-11 13:06:56,525 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:06:56,527 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:06:56,536 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmppa3no2ns.
+2026-05-11 13:06:56,545 - INFO - Opening browser.
+2026-05-11 13:06:56,547 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpp935k43t.
+2026-05-11 13:06:56,548 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpp935k43t
+2026-05-11 13:06:57,237 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmppa3no2ns/index.html
+2026-05-11 13:06:57,288 - INFO - Waiting on all navigates
+2026-05-11 13:07:00,120 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:07:00,125 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:07:00,127 - INFO - Got 296B
+2026-05-11 13:07:00,128 - INFO - Processing _Engagement_Metrics_Over_Time.png
+2026-05-11 13:07:00,129 - INFO - Sending big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 13:07:00,574 - INFO - Sent big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 13:07:00,599 - INFO - Reloading tab 296B before return.
+2026-05-11 13:07:01,016 - INFO - Putting tab 296B back (queue size: 0).
+2026-05-11 13:07:01,018 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:07:01,021 - INFO - Exiting Kaleido
+2026-05-11 13:07:01,024 - INFO - Closing browser.
+2026-05-11 13:07:01,085 - INFO - Closing browser.
+2026-05-11 13:07:01,088 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:07:01,090 - INFO - shutil.rmtree worked.
+2026-05-11 13:07:01,095 - INFO - Cancelling tasks.
+2026-05-11 13:07:01,097 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:07:02,367 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:07:02,402 - INFO - shutil.rmtree worked.
+2026-05-11 13:07:02,410 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:07:02,414 - INFO - shutil.rmtree worked.
+2026-05-11 13:07:02,418 - INFO - Cancelling tasks.
+2026-05-11 13:07:02,425 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:07:02,462 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:07:02,465 - INFO - shutil.rmtree worked.
+2026-05-11 13:25:03,347 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-11 13:25:05,420 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-11 13:25:07,135 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-11 13:25:09,043 - INFO - Stored channel '5-Minute Crafts' with 12 videos
+2026-05-11 13:25:18,100 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-11 13:25:20,063 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-11 13:25:21,802 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-11 13:25:23,387 - INFO - Stored channel '5-Minute Crafts' with 12 videos
+2026-05-11 13:26:12,226 - INFO - Query success: 142 rows
+2026-05-11 13:49:59,146 - INFO - Query success: 142 rows
+2026-05-11 13:52:15,353 - INFO - Query success: 142 rows
+2026-05-11 13:52:20,929 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:52:20,997 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:52:21,001 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpus1hhwk3.
+2026-05-11 13:52:21,005 - INFO - Opening browser.
+2026-05-11 13:52:21,008 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp6xzs_mhr.
+2026-05-11 13:52:21,009 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmp6xzs_mhr
+2026-05-11 13:52:22,324 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpus1hhwk3/index.html
+2026-05-11 13:52:22,326 - INFO - Waiting on all navigates
+2026-05-11 13:52:25,665 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:52:25,669 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:52:25,670 - INFO - Got 327C
+2026-05-11 13:52:25,672 - INFO - Processing _Upload_Frequency_Heatmap.png
+2026-05-11 13:52:25,674 - INFO - Sending big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 13:52:26,058 - INFO - Sent big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 13:52:26,062 - INFO - Reloading tab 327C before return.
+2026-05-11 13:52:26,295 - INFO - Putting tab 327C back (queue size: 0).
+2026-05-11 13:52:26,296 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:52:26,297 - INFO - Exiting Kaleido
+2026-05-11 13:52:26,299 - INFO - Closing browser.
+2026-05-11 13:52:26,356 - INFO - Closing browser.
+2026-05-11 13:52:26,366 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:52:26,373 - INFO - shutil.rmtree worked.
+2026-05-11 13:52:26,379 - INFO - Cancelling tasks.
+2026-05-11 13:52:26,388 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:52:27,923 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:52:27,925 - INFO - shutil.rmtree worked.
+2026-05-11 13:52:27,927 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:52:27,928 - INFO - shutil.rmtree worked.
+2026-05-11 13:52:27,929 - INFO - Cancelling tasks.
+2026-05-11 13:52:27,930 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:52:28,127 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:52:28,130 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:30,171 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:58:30,179 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:58:30,181 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp8t8bqoc1.
+2026-05-11 13:58:30,191 - INFO - Opening browser.
+2026-05-11 13:58:30,195 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpbrpvux57.
+2026-05-11 13:58:30,197 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpbrpvux57
+2026-05-11 13:58:31,219 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmp8t8bqoc1/index.html
+2026-05-11 13:58:31,224 - INFO - Waiting on all navigates
+2026-05-11 13:58:34,800 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:58:34,804 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:58:34,807 - INFO - Got 205C
+2026-05-11 13:58:34,809 - INFO - Processing _Upload_Frequency_Heatmap.png
+2026-05-11 13:58:34,813 - INFO - Sending big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 13:58:35,193 - INFO - Sent big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 13:58:35,195 - INFO - Reloading tab 205C before return.
+2026-05-11 13:58:35,423 - INFO - Putting tab 205C back (queue size: 0).
+2026-05-11 13:58:35,424 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:58:35,425 - INFO - Exiting Kaleido
+2026-05-11 13:58:35,427 - INFO - Closing browser.
+2026-05-11 13:58:35,484 - INFO - Closing browser.
+2026-05-11 13:58:35,488 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:35,493 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:35,494 - INFO - Cancelling tasks.
+2026-05-11 13:58:35,495 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:58:36,035 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:36,037 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:36,038 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:36,040 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:36,041 - INFO - Cancelling tasks.
+2026-05-11 13:58:36,041 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:58:36,073 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:36,075 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:36,188 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:58:36,191 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:58:36,193 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpxhftjkhx.
+2026-05-11 13:58:36,196 - INFO - Opening browser.
+2026-05-11 13:58:36,199 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpae7dyeos.
+2026-05-11 13:58:36,200 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpae7dyeos
+2026-05-11 13:58:37,303 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpxhftjkhx/index.html
+2026-05-11 13:58:37,308 - INFO - Waiting on all navigates
+2026-05-11 13:58:41,358 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:58:41,363 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:58:41,364 - INFO - Got C874
+2026-05-11 13:58:41,366 - INFO - Processing _View_Count_Distribution.png
+2026-05-11 13:58:41,367 - INFO - Sending big command for _View_Count_Distribution.png.
+2026-05-11 13:58:41,620 - INFO - Sent big command for _View_Count_Distribution.png.
+2026-05-11 13:58:41,622 - INFO - Reloading tab C874 before return.
+2026-05-11 13:58:41,832 - INFO - Putting tab C874 back (queue size: 0).
+2026-05-11 13:58:41,833 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:58:41,834 - INFO - Exiting Kaleido
+2026-05-11 13:58:41,836 - INFO - Closing browser.
+2026-05-11 13:58:41,911 - INFO - Closing browser.
+2026-05-11 13:58:41,920 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:41,926 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:41,932 - INFO - Cancelling tasks.
+2026-05-11 13:58:41,951 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:58:42,398 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:42,400 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:42,401 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:42,403 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:42,403 - INFO - Cancelling tasks.
+2026-05-11 13:58:42,403 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:58:42,434 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:42,435 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:42,499 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:58:42,501 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:58:42,503 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp7dhg_wxy.
+2026-05-11 13:58:42,506 - INFO - Opening browser.
+2026-05-11 13:58:42,509 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpliohxw7s.
+2026-05-11 13:58:42,509 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpliohxw7s
+2026-05-11 13:58:43,528 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmp7dhg_wxy/index.html
+2026-05-11 13:58:43,534 - INFO - Waiting on all navigates
+2026-05-11 13:58:46,993 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:58:47,000 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:58:47,004 - INFO - Got 8CEC
+2026-05-11 13:58:47,008 - INFO - Processing _Engagement_Metrics_Over_Time.png
+2026-05-11 13:58:47,012 - INFO - Sending big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 13:58:47,380 - INFO - Sent big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 13:58:47,381 - INFO - Reloading tab 8CEC before return.
+2026-05-11 13:58:47,615 - INFO - Putting tab 8CEC back (queue size: 0).
+2026-05-11 13:58:47,615 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:58:47,616 - INFO - Exiting Kaleido
+2026-05-11 13:58:47,617 - INFO - Closing browser.
+2026-05-11 13:58:47,675 - INFO - Closing browser.
+2026-05-11 13:58:47,685 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:47,692 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:47,700 - INFO - Cancelling tasks.
+2026-05-11 13:58:47,702 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:58:48,226 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:48,227 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:48,228 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:48,230 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:48,230 - INFO - Cancelling tasks.
+2026-05-11 13:58:48,231 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:58:48,254 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:58:48,255 - INFO - shutil.rmtree worked.
+2026-05-11 13:58:50,392 - INFO - Query success: 142 rows
+2026-05-11 13:58:56,149 - INFO - Query success: 142 rows
+2026-05-11 13:58:56,424 - INFO - Query success: 142 rows
+2026-05-11 13:59:04,037 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:59:04,098 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:59:04,103 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmptt97cumz.
+2026-05-11 13:59:04,105 - INFO - Opening browser.
+2026-05-11 13:59:04,108 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp057z8yrq.
+2026-05-11 13:59:04,109 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmp057z8yrq
+2026-05-11 13:59:05,086 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmptt97cumz/index.html
+2026-05-11 13:59:05,101 - INFO - Waiting on all navigates
+2026-05-11 13:59:08,367 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:59:08,373 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:59:08,374 - INFO - Got D8B6
+2026-05-11 13:59:08,374 - INFO - Processing _Upload_Frequency_Heatmap.png
+2026-05-11 13:59:08,375 - INFO - Sending big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 13:59:08,752 - INFO - Sent big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 13:59:08,756 - INFO - Reloading tab D8B6 before return.
+2026-05-11 13:59:08,995 - INFO - Putting tab D8B6 back (queue size: 0).
+2026-05-11 13:59:08,995 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:59:08,996 - INFO - Exiting Kaleido
+2026-05-11 13:59:08,996 - INFO - Closing browser.
+2026-05-11 13:59:09,049 - INFO - Closing browser.
+2026-05-11 13:59:09,052 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:09,057 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:09,058 - INFO - Cancelling tasks.
+2026-05-11 13:59:09,059 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:59:09,932 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:09,933 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:09,934 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:09,935 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:09,936 - INFO - Cancelling tasks.
+2026-05-11 13:59:09,936 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:59:09,959 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:09,960 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:10,041 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:59:10,042 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:59:10,043 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpqqicrgw9.
+2026-05-11 13:59:10,045 - INFO - Opening browser.
+2026-05-11 13:59:10,047 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp78esrxo8.
+2026-05-11 13:59:10,047 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmp78esrxo8
+2026-05-11 13:59:10,710 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpqqicrgw9/index.html
+2026-05-11 13:59:10,712 - INFO - Waiting on all navigates
+2026-05-11 13:59:14,374 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:59:14,377 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:59:14,377 - INFO - Got 247F
+2026-05-11 13:59:14,378 - INFO - Processing _View_Count_Distribution.png
+2026-05-11 13:59:14,378 - INFO - Sending big command for _View_Count_Distribution.png.
+2026-05-11 13:59:14,591 - INFO - Sent big command for _View_Count_Distribution.png.
+2026-05-11 13:59:14,592 - INFO - Reloading tab 247F before return.
+2026-05-11 13:59:14,754 - INFO - Putting tab 247F back (queue size: 0).
+2026-05-11 13:59:14,754 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:59:14,755 - INFO - Exiting Kaleido
+2026-05-11 13:59:14,755 - INFO - Closing browser.
+2026-05-11 13:59:14,790 - INFO - Closing browser.
+2026-05-11 13:59:14,793 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:14,794 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:14,795 - INFO - Cancelling tasks.
+2026-05-11 13:59:14,795 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:59:17,457 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:17,458 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:17,458 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:17,459 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:17,460 - INFO - Cancelling tasks.
+2026-05-11 13:59:17,460 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:59:17,535 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 13:59:17,537 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 13:59:17,538 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpxpoy5awq.
+2026-05-11 13:59:17,541 - INFO - Opening browser.
+2026-05-11 13:59:17,544 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmps4hiuocl.
+2026-05-11 13:59:17,545 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmps4hiuocl
+2026-05-11 13:59:18,314 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmpxpoy5awq/index.html
+2026-05-11 13:59:18,325 - INFO - Waiting on all navigates
+2026-05-11 13:59:23,074 - INFO - All navigates done, putting them all in queue.
+2026-05-11 13:59:23,077 - INFO - Getting tab from queue (has 1)
+2026-05-11 13:59:23,078 - INFO - Got CE4A
+2026-05-11 13:59:23,078 - INFO - Processing _Engagement_Metrics_Over_Time.png
+2026-05-11 13:59:23,079 - INFO - Sending big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 13:59:23,310 - INFO - Sent big command for _Engagement_Metrics_Over_Time.png.
+2026-05-11 13:59:23,311 - INFO - Reloading tab CE4A before return.
+2026-05-11 13:59:23,476 - INFO - Putting tab CE4A back (queue size: 0).
+2026-05-11 13:59:23,477 - INFO - Waiting for all cleanups to finish.
+2026-05-11 13:59:23,477 - INFO - Exiting Kaleido
+2026-05-11 13:59:23,477 - INFO - Closing browser.
+2026-05-11 13:59:23,515 - INFO - Closing browser.
+2026-05-11 13:59:23,518 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:23,520 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:23,520 - INFO - Cancelling tasks.
+2026-05-11 13:59:23,521 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:59:24,910 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:24,911 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:24,911 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:24,912 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:24,913 - INFO - Cancelling tasks.
+2026-05-11 13:59:24,913 - INFO - Exiting Kaleido/Choreo
+2026-05-11 13:59:24,933 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:24,934 - INFO - shutil.rmtree worked.
+2026-05-11 13:59:25,118 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 13:59:25,119 - INFO - shutil.rmtree worked.
+2026-05-11 14:23:06,553 - INFO - Query success: 142 rows
+2026-05-11 14:23:15,105 - INFO - Chromium init'ed with kwargs {}
+2026-05-11 14:23:15,143 - INFO - Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-11 14:23:15,148 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmp7fwwcbu6.
+2026-05-11 14:23:15,151 - INFO - Opening browser.
+2026-05-11 14:23:15,153 - INFO - Temp directory created: C:\Users\sweth\AppData\Local\Temp\tmpczqd6exf.
+2026-05-11 14:23:15,154 - INFO - Temporary directory at: C:\Users\sweth\AppData\Local\Temp\tmpczqd6exf
+2026-05-11 14:23:16,262 - INFO - Conforming 1 to file:///C:/Users/sweth/AppData/Local/Temp/tmp7fwwcbu6/index.html
+2026-05-11 14:23:16,312 - INFO - Waiting on all navigates
+2026-05-11 14:23:20,337 - INFO - All navigates done, putting them all in queue.
+2026-05-11 14:23:20,368 - INFO - Getting tab from queue (has 1)
+2026-05-11 14:23:20,390 - INFO - Got 6AFD
+2026-05-11 14:23:20,394 - INFO - Processing _Upload_Frequency_Heatmap.png
+2026-05-11 14:23:20,398 - INFO - Sending big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 14:23:20,901 - INFO - Sent big command for _Upload_Frequency_Heatmap.png.
+2026-05-11 14:23:20,910 - INFO - Reloading tab 6AFD before return.
+2026-05-11 14:23:21,249 - INFO - Putting tab 6AFD back (queue size: 0).
+2026-05-11 14:23:21,251 - INFO - Waiting for all cleanups to finish.
+2026-05-11 14:23:21,253 - INFO - Exiting Kaleido
+2026-05-11 14:23:21,256 - INFO - Closing browser.
+2026-05-11 14:23:21,383 - INFO - Closing browser.
+2026-05-11 14:23:21,397 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 14:23:21,408 - INFO - shutil.rmtree worked.
+2026-05-11 14:23:21,411 - INFO - Cancelling tasks.
+2026-05-11 14:23:21,422 - INFO - Exiting Kaleido/Choreo
+2026-05-11 14:23:22,314 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 14:23:22,317 - INFO - shutil.rmtree worked.
+2026-05-11 14:23:22,318 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 14:23:22,319 - INFO - shutil.rmtree worked.
+2026-05-11 14:23:22,320 - INFO - Cancelling tasks.
+2026-05-11 14:23:22,321 - INFO - Exiting Kaleido/Choreo
+2026-05-11 14:23:22,468 - INFO - TemporaryDirectory.cleanup() worked.
+2026-05-11 14:23:22,470 - INFO - shutil.rmtree worked.
+2026-05-11 15:18:59,110 - INFO - Query success: 142 rows
+2026-05-11 15:27:16,502 - INFO - Query success: 142 rows
+2026-05-11 15:27:45,480 - INFO - Query success: 1 rows
+2026-05-11 15:27:45,496 - INFO - Query success: 1 rows
+2026-05-11 15:27:45,520 - INFO - Query success: 1 rows
+2026-05-11 15:27:51,792 - INFO - Query success: 1 rows
+2026-05-11 15:27:51,815 - INFO - Query success: 1 rows
+2026-05-11 15:27:51,846 - INFO - Query success: 1 rows
+2026-05-11 15:27:56,857 - INFO - Query success: 1 rows
+2026-05-11 15:27:56,865 - INFO - Query success: 1 rows
+2026-05-11 15:27:56,875 - INFO - Query success: 1 rows
+2026-05-11 15:27:59,981 - INFO - Query success: 1 rows
+2026-05-11 15:27:59,988 - INFO - Query success: 1 rows
+2026-05-11 15:27:59,996 - INFO - Query success: 1 rows
+2026-05-11 15:28:03,604 - INFO - Query success: 1 rows
+2026-05-11 15:28:03,610 - INFO - Query success: 1 rows
+2026-05-11 15:28:03,631 - INFO - Query success: 1 rows
+2026-05-11 15:30:02,620 - INFO - Query success: 142 rows
+2026-05-11 15:30:08,331 - INFO - Query success: 1 rows
+2026-05-11 15:30:08,414 - INFO - Query success: 1 rows
+2026-05-11 15:30:08,430 - INFO - Query success: 1 rows
+2026-05-11 15:30:08,458 - INFO - Query success: 1 rows
+2026-05-11 15:30:14,910 - INFO - Query success: 9 rows
+2026-05-11 15:30:14,955 - INFO - Query success: 1 rows
+2026-05-11 15:30:14,963 - INFO - Query success: 1 rows
+2026-05-11 15:30:14,971 - INFO - Query success: 1 rows
+2026-05-11 15:33:21,933 - INFO - Query success: 142 rows
+2026-05-11 15:34:47,527 - INFO - Query success: 142 rows
+2026-05-11 15:43:48,302 - INFO - Query success: 142 rows
+2026-05-11 15:43:55,016 - INFO - Query success: 19 rows
+2026-05-11 15:43:55,086 - INFO - Query success: 1 rows
+2026-05-11 15:43:55,102 - INFO - Query success: 1 rows
+2026-05-11 15:43:55,123 - INFO - Query success: 1 rows
+2026-05-11 15:46:09,715 - INFO - Query success: 142 rows
+2026-05-11 15:48:14,360 - INFO - Query success: 142 rows
+2026-05-11 15:49:03,655 - INFO - Query success: 142 rows
+2026-05-11 15:51:05,584 - INFO - Query success: 142 rows
+2026-05-11 15:51:39,681 - INFO - Query success: 142 rows
+2026-05-11 15:56:26,269 - INFO - Query success: 1 rows
+2026-05-11 15:56:26,323 - INFO - Query success: 1 rows
+2026-05-11 15:56:26,349 - INFO - Query success: 1 rows
+2026-05-11 15:56:33,149 - INFO - Query success: 1 rows
+2026-05-11 15:56:33,157 - INFO - Query success: 1 rows
+2026-05-11 15:56:33,167 - INFO - Query success: 1 rows
+2026-05-11 15:56:35,563 - INFO - Query success: 1 rows
+2026-05-11 15:56:35,571 - INFO - Query success: 1 rows
+2026-05-11 15:56:35,582 - INFO - Query success: 1 rows
+2026-05-11 15:56:45,306 - INFO - Query success: 1 rows
+2026-05-11 15:56:45,333 - INFO - Query success: 1 rows
+2026-05-11 15:56:45,346 - INFO - Query success: 1 rows
+2026-05-11 15:56:48,139 - INFO - Query success: 1 rows
+2026-05-11 15:56:48,150 - INFO - Query success: 1 rows
+2026-05-11 15:56:48,168 - INFO - Query success: 1 rows
+2026-05-11 15:56:52,015 - INFO - Query success: 1 rows
+2026-05-11 15:56:52,024 - INFO - Query success: 1 rows
+2026-05-11 15:56:52,039 - INFO - Query success: 1 rows
+2026-05-11 15:56:52,140 - INFO - Query success: 1 rows
+2026-05-11 15:56:52,167 - INFO - Query success: 1 rows
+2026-05-11 15:56:52,191 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,190 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,198 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,209 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,283 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,291 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,302 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,348 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,376 - INFO - Query success: 1 rows
+2026-05-11 15:56:54,401 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,679 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,688 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,708 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,821 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,829 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,838 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,852 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,860 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,869 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,891 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,917 - INFO - Query success: 1 rows
+2026-05-11 15:56:57,939 - INFO - Query success: 1 rows
+2026-05-11 16:00:48,179 - INFO - Query success: 142 rows
+2026-05-11 16:28:36,123 - INFO - Query success: 142 rows
+2026-05-11 19:38:32,744 - INFO - Query success: 142 rows
+2026-05-12 14:50:30,519 - INFO - Query success: 1 rows
+2026-05-12 14:50:30,549 - INFO - Query success: 1 rows
+2026-05-12 14:50:30,600 - INFO - Query success: 1 rows
+2026-05-12 14:50:47,277 - INFO - Query success: 1 rows
+2026-05-12 14:50:47,301 - INFO - Query success: 1 rows
+2026-05-12 14:50:47,313 - INFO - Query success: 1 rows
+2026-05-12 14:50:50,473 - INFO - Query success: 1 rows
+2026-05-12 14:50:50,480 - INFO - Query success: 1 rows
+2026-05-12 14:50:50,490 - INFO - Query success: 1 rows
+2026-05-12 14:50:54,041 - INFO - Query success: 1 rows
+2026-05-12 14:50:54,051 - INFO - Query success: 1 rows
+2026-05-12 14:50:54,062 - INFO - Query success: 1 rows
+2026-05-12 14:51:00,440 - INFO - Query success: 1 rows
+2026-05-12 14:51:00,448 - INFO - Query success: 1 rows
+2026-05-12 14:51:00,460 - INFO - Query success: 1 rows
+2026-05-12 14:51:02,973 - INFO - Query success: 1 rows
+2026-05-12 14:51:02,983 - INFO - Query success: 1 rows
+2026-05-12 14:51:03,020 - INFO - Query success: 1 rows
+2026-05-12 14:51:07,591 - INFO - Query success: 1 rows
+2026-05-12 14:51:07,598 - INFO - Query success: 1 rows
+2026-05-12 14:51:07,608 - INFO - Query success: 1 rows
+2026-05-12 14:52:19,525 - INFO - Query success: 142 rows
+2026-05-12 14:59:40,812 - INFO - Query success: 1 rows
+2026-05-12 14:59:40,819 - INFO - Query success: 1 rows
+2026-05-12 14:59:40,857 - INFO - Query success: 1 rows
